@@ -2,13 +2,11 @@ from django.http import HttpResponse
 from django.shortcuts import render
 
 def home(request):
-    # return HttpResponse("Hello, this is my Blog Home Page! Hello Divyansh Vats")
-    return render(request,'index.html')
+    return render(request,'website/home.html')
 def about(request):
-    return HttpResponse("Hello, this is my Blog About Page! Hello Divyansh Vats")
+    return render(request,"website/about.html")
 def contact(request):
-    return HttpResponse("Hello, this is my Blog Contact Page! Hello Divyansh Vats")
+    return render(request,"website/contact.html")
 def personal(request):
-    return HttpResponse("Hello, this is my Blog Personal Page! Hello Divyansh Vats")
-
+    return render(request,"website/personal.html")
 
